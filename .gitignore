@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Video va anh du lieu sinh tu chuong trinh
+data/*.mp4
+snapshots/*.jpg
+snapshots/*.png
+
+# File cau hinh rieng cua VS Code
+.vscode/
