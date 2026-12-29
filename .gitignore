@@ -12,3 +12,15 @@ snapshots/*.png
 
 # File cau hinh rieng cua VS Code
 .vscode/
+
+# Build & runtime artifacts
+build/
+cpp/build/
+CMakeCache.txt
+CMakeFiles/
+bev_out/
+snapshots/
+data/*.mp4
+*.o
+*.so
+tempCodeRunnerFile.py
